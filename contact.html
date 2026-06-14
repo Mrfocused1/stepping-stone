@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Stepping Stones</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=1" />
+<meta name="theme-color" content="#172749" />
+<meta name="description" content="Get in touch with Stepping Stones — request to join, volunteer, donate or partner with our London youth charity." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet" />
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: {
+      colors: { 'offsite-main': '#172749', 'offsite-secondary': '#a0ffe8', 'gray-green': '#eee5d7', 'lime-green': '#deff4e', 'dark-green': '#273a1f', 'black-green': '#292222' },
+      fontFamily: { nichrome: ['Anton', 'Arial Narrow', 'sans-serif'], general: ['"General Sans"', 'system-ui', 'sans-serif'] },
+    } },
+  };
+</script>
+<link rel="stylesheet" href="styles.css?v=4" />
+<noscript><style>[data-reveal]{opacity:1!important;}</style></noscript>
+</head>
+
+<body class="font-general bg-offsite-main text-offsite-secondary antialiased min-h-screen flex flex-col">
+
+<!-- NAV -->
+<header class="w-full max-w-[1360px] mx-auto xl:px-14 px-4 md:pt-8 pt-6">
+  <div class="hidden md:grid grid-cols-[1fr_auto_1fr] items-center">
+    <nav class="flex items-center gap-6" aria-label="Social links">
+      <a href="#" class="uppercase leading-none tracking-wider font-nichrome text-offsite-secondary md:text-[16px] lg:text-[20px] hover:opacity-70 transition">Instagram</a>
+      <a href="#" class="uppercase leading-none tracking-wider font-nichrome text-offsite-secondary md:text-[16px] lg:text-[20px] hover:opacity-70 transition">LinkedIn</a>
+    </nav>
+    <a aria-label="Stepping Stones — home" class="inline-flex items-center text-offsite-secondary" href="index.html">
+      <span class="brand-logo h-[22px] lg:h-[26px]" aria-hidden="true"></span>
+    </a>
+    <div class="flex justify-end items-center gap-3">
+      <a href="index.html" class="uppercase leading-none tracking-wider font-nichrome text-offsite-secondary md:text-[18px] lg:text-[24px] md:px-[16px] lg:px-[25px] py-[10px] border bg-transparent border-offsite-secondary transition-all duration-300 ease-in hover:bg-offsite-secondary hover:text-offsite-main inline-flex justify-center items-center">Home</a>
+      <a href="#form" class="uppercase leading-none tracking-wider font-nichrome text-offsite-main md:text-[18px] lg:text-[24px] md:px-[16px] lg:px-[25px] py-[10px] border border-offsite-secondary bg-offsite-secondary transition-all duration-300 ease-in hover:bg-offsite-main hover:text-offsite-secondary inline-flex justify-center items-center">Enquire</a>
+    </div>
+  </div>
+  <div class="md:hidden flex items-center justify-between">
+    <a aria-label="Stepping Stones — home" class="inline-flex items-center text-offsite-secondary" href="index.html">
+      <span class="brand-logo h-[20px]" aria-hidden="true"></span>
+    </a>
+    <a href="index.html" class="uppercase font-nichrome text-offsite-main text-[16px] px-4 py-2 bg-offsite-secondary">Home</a>
+  </div>
+</header>
+
+<!-- CONTACT -->
+<main id="form" class="w-full max-w-[1360px] mx-auto xl:px-14 px-4 md:py-[100px] py-[56px] flex-1">
+  <div class="grid md:grid-cols-[0.9fr_1.1fr] gap-12 md:gap-20 items-start">
+    <!-- left: intro -->
+    <div data-reveal>
+      <p class="font-nichrome uppercase tracking-wider text-offsite-secondary/60 text-[18px] md:text-[22px]">Get in touch</p>
+      <h1 class="text-offsite-secondary font-nichrome uppercase leading-[0.95] md:text-[64px] text-[40px] mt-3 md:mt-5">Request to join the mission</h1>
+      <p class="font-general text-[18px] md:text-[20px] leading-snug mt-5 text-offsite-secondary/80 max-w-[460px]">Whether you want to give, volunteer, partner with us or just learn more — tell us a little about you and we'll be in touch within two working days.</p>
+      <div class="mt-8 md:mt-10 flex flex-col gap-3">
+        <a href="mailto:hello@steppingstones.org.uk" class="font-general text-[17px] md:text-[19px] text-offsite-secondary hover:opacity-70 transition">hello@steppingstones.org.uk</a>
+        <span class="font-general text-[17px] md:text-[19px] text-offsite-secondary/70">020 7946 0123</span>
+        <span class="font-general text-[16px] text-offsite-secondary/60 max-w-[320px]">The Peckham Hub, Rye Lane, London SE15</span>
+      </div>
+    </div>
+
+    <!-- right: form -->
+    <div data-reveal>
+      <form id="enquiry-form" class="flex flex-col gap-5" novalidate>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <label class="flex flex-col gap-2">
+            <span class="font-general text-[14px] uppercase tracking-wide text-offsite-secondary/70">Full name</span>
+            <input type="text" name="name" required autocomplete="name" class="form-field" placeholder="Your name" />
+          </label>
+          <label class="flex flex-col gap-2">
+            <span class="font-general text-[14px] uppercase tracking-wide text-offsite-secondary/70">Email</span>
+            <input type="email" name="email" required autocomplete="email" class="form-field" placeholder="you@email.com" />
+          </label>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <label class="flex flex-col gap-2">
+            <span class="font-general text-[14px] uppercase tracking-wide text-offsite-secondary/70">Phone <span class="opacity-50 normal-case">(optional)</span></span>
+            <input type="tel" name="phone" autocomplete="tel" class="form-field" placeholder="07…" />
+          </label>
+          <label class="flex flex-col gap-2">
+            <span class="font-general text-[14px] uppercase tracking-wide text-offsite-secondary/70">I'd like to</span>
+            <select name="reason" class="form-field">
+              <option>Volunteer / mentor</option>
+              <option>Donate or fundraise</option>
+              <option>Partner with us</option>
+              <option>General enquiry</option>
+            </select>
+          </label>
+        </div>
+        <label class="flex flex-col gap-2">
+          <span class="font-general text-[14px] uppercase tracking-wide text-offsite-secondary/70">Message</span>
+          <textarea name="message" rows="5" class="form-field resize-none" placeholder="Tell us a little about how you'd like to get involved…"></textarea>
+        </label>
+        <button type="submit" class="group mt-1 border-[2px] uppercase text-offsite-main bg-offsite-secondary font-nichrome md:text-[24px] text-[20px] h-[60px] inline-flex w-full sm:w-fit justify-center items-center gap-3 px-8 transition-all duration-300 ease-in border-offsite-secondary hover:bg-transparent hover:text-offsite-secondary">Send enquiry
+          <svg viewBox="0 0 24 24" fill="none" class="w-[22px] h-[22px]" aria-hidden="true"><path d="M12 4L10.59 5.41L16.17 11H4V13H16.17L10.59 18.59L12 20L20 12L12 4Z" fill="currentColor"/></svg>
+        </button>
+      </form>
+      <div id="enquiry-thanks" class="hidden border border-offsite-secondary/30 rounded-sm p-8 bg-white/5">
+        <h2 class="font-nichrome uppercase text-offsite-secondary text-[28px] md:text-[34px] leading-none">Thank you — message sent</h2>
+        <p class="font-general text-[17px] text-offsite-secondary/80 mt-3">We've received your enquiry and a member of our team will be in touch within two working days. Thanks for backing London's young people.</p>
+        <a href="index.html" class="inline-block mt-5 font-nichrome uppercase text-lime-green hover:opacity-70 transition">← Back to home</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="w-full bg-offsite-main overflow-hidden pt-[48px] border-t border-offsite-secondary/15">
+  <div class="max-w-[1360px] mx-auto w-full xl:px-14 px-4">
+    <div class="grid md:grid-cols-[1fr_auto] gap-10 items-start pb-12">
+      <div class="flex flex-col gap-3">
+        <div class="flex items-center gap-5">
+          <a href="#" class="uppercase tracking-wider font-nichrome text-offsite-secondary text-[18px] hover:opacity-70 transition">Instagram</a>
+          <a href="#" class="uppercase tracking-wider font-nichrome text-offsite-secondary text-[18px] hover:opacity-70 transition">LinkedIn</a>
+        </div>
+        <a href="mailto:hello@steppingstones.org.uk" class="text-offsite-secondary/80 font-general text-[16px] hover:text-offsite-secondary transition">hello@steppingstones.org.uk</a>
+      </div>
+      <nav class="flex flex-col gap-2 md:text-right">
+        <a href="index.html" class="text-offsite-secondary/80 font-general text-[16px] hover:text-offsite-secondary transition">Home</a>
+        <a href="#" class="text-offsite-secondary/80 font-general text-[16px] hover:text-offsite-secondary transition">Privacy policy</a>
+        <a href="#" class="text-offsite-secondary/80 font-general text-[16px] hover:text-offsite-secondary transition">Cookie policy</a>
+      </nav>
+    </div>
+    <p class="mt-2 pb-10 text-[13px] md:text-[14px]">
+      <a href="https://www.bridgewayaibootcamp.com" target="_blank" rel="noopener noreferrer" class="credit-link inline-block font-general font-light text-offsite-secondary/45 transition-colors">Designed by Bridgeway AI Bootcamp</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var form = document.getElementById("enquiry-form");
+    var thanks = document.getElementById("enquiry-thanks");
+    if (!form) return;
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+      form.classList.add("hidden");
+      thanks.classList.remove("hidden");
+      thanks.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  })();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="app.js?v=4"></script>
+</body>
+</html>
